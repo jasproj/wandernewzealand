@@ -21261,9 +21261,9 @@
       "timeOfDay": "",
       "capacity": null,
       "enrichmentSource": "",
-      "status": "active",
-      "statusReason": null,
-      "statusFirstSeen": null,
+      "status": "inactive",
+      "statusReason": "fareharbor-item-archived",
+      "statusFirstSeen": "2026-12-04",
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.304870",
       "priceEnrichmentSource": "extract-prices-v7-api",
@@ -25331,7 +25331,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 159,
+      "price": 185,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 94,
@@ -25370,8 +25370,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305255",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:04:56.243Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -25379,8 +25379,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 15900,
-          "price": 159,
+          "priceCents": 18500,
+          "price": 185,
           "minPartySize": 1
         },
         {
@@ -25388,8 +25388,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 8000,
-          "price": 80,
+          "priceCents": 8500,
+          "price": 85,
           "minPartySize": 1
         },
         {
@@ -26909,7 +26909,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 119,
+      "price": 129,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 93,
@@ -26945,8 +26945,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305517",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:04:56.243Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -26954,8 +26954,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 11900,
-          "price": 119,
+          "priceCents": 12900,
+          "price": 129,
           "minPartySize": 1
         },
         {
@@ -26963,8 +26963,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 5900,
-          "price": 59,
+          "priceCents": 6400,
+          "price": 64,
           "minPartySize": 1
         },
         {
@@ -26989,7 +26989,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 219,
+      "price": 229,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 93,
@@ -27027,8 +27027,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305527",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:04:56.243Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -27036,8 +27036,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 21900,
-          "price": 219,
+          "priceCents": 22900,
+          "price": 229,
           "minPartySize": 1
         },
         {
@@ -27045,8 +27045,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 11900,
-          "price": 119,
+          "priceCents": 10900,
+          "price": 109,
           "minPartySize": 1
         },
         {
@@ -27071,7 +27071,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 159,
+      "price": 179,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 93,
@@ -27109,8 +27109,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305538",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:06.795Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -27118,8 +27118,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 15900,
-          "price": 159,
+          "priceCents": 17900,
+          "price": 179,
           "minPartySize": 1
         },
         {
@@ -27153,7 +27153,7 @@
       "category": "",
       "location": "New Zealand/Southland/Te Anau",
       "island": "te-anau",
-      "price": 145,
+      "price": 154,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 92,
@@ -27193,8 +27193,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305548",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:06.795Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -27202,17 +27202,17 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 14500,
-          "price": 145,
+          "priceCents": 15400,
+          "price": 154,
           "minPartySize": 1
         },
         {
           "id": 447682,
           "singular": "Child",
           "plural": "Children",
-          "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 6900,
-          "price": 69,
+          "note": "Ages 5-15 | Must be booked with an Adult",
+          "priceCents": 7500,
+          "price": 75,
           "minPartySize": 1
         },
         {
@@ -27468,9 +27468,9 @@
       "timeOfDay": "",
       "capacity": null,
       "enrichmentSource": "",
-      "status": "active",
-      "statusReason": null,
-      "statusFirstSeen": null,
+      "status": "inactive",
+      "statusReason": "fareharbor-item-archived",
+      "statusFirstSeen": "2026-12-04",
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305577",
       "priceEnrichmentSource": "extract-prices-v7-api",
@@ -27884,7 +27884,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 135,
+      "price": 149,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 92,
@@ -27923,8 +27923,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305631",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:16.223Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -27932,8 +27932,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 13500,
-          "price": 135,
+          "priceCents": 14900,
+          "price": 149,
           "minPartySize": 1
         },
         {
@@ -27941,8 +27941,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 6800,
-          "price": 68,
+          "priceCents": 6900,
+          "price": 69,
           "minPartySize": 1
         },
         {
@@ -28448,7 +28448,7 @@
       "category": "",
       "location": "New Zealand/Southland/Manapouri",
       "island": "manapouri",
-      "price": 359,
+      "price": 399,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 92,
@@ -28485,8 +28485,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305732",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:16.223Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -28494,8 +28494,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 35900,
-          "price": 359,
+          "priceCents": 39900,
+          "price": 399,
           "minPartySize": 1
         },
         {
@@ -28503,8 +28503,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 17900,
-          "price": 179,
+          "priceCents": 19900,
+          "price": 199,
           "minPartySize": 1
         },
         {
@@ -28626,7 +28626,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 514,
+      "price": 549,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 91,
@@ -28664,8 +28664,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305752",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:16.223Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -28673,17 +28673,17 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 51400,
-          "price": 514,
+          "priceCents": 54900,
+          "price": 549,
           "minPartySize": 1
         },
         {
           "id": 447682,
           "singular": "Child",
           "plural": "Children",
-          "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 31400,
-          "price": 314,
+          "note": "Ages 5-15",
+          "priceCents": 31900,
+          "price": 319,
           "minPartySize": 1
         },
         {
@@ -28786,7 +28786,7 @@
       "category": "",
       "location": "New Zealand/Southland/Te Anau",
       "island": "te-anau",
-      "price": 383,
+      "price": 423,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 92,
@@ -28824,8 +28824,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.305771",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:26.170Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -28833,17 +28833,17 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 38300,
-          "price": 383,
+          "priceCents": 42300,
+          "price": 423,
           "minPartySize": 1
         },
         {
           "id": 447682,
           "singular": "Child",
           "plural": "Children",
-          "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 20100,
-          "price": 201,
+          "note": "Ages 5-15",
+          "priceCents": 22300,
+          "price": 223,
           "minPartySize": 1
         },
         {
@@ -29918,7 +29918,7 @@
       "category": "",
       "location": "New Zealand/Southland/Oban",
       "island": "oban",
-      "price": 59,
+      "price": 65,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 85,
@@ -29950,8 +29950,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.306231",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:26.170Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -29959,8 +29959,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 5900,
-          "price": 59,
+          "priceCents": 6500,
+          "price": 65,
           "minPartySize": 1
         },
         {
@@ -29968,8 +29968,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 2900,
-          "price": 29,
+          "priceCents": 3500,
+          "price": 35,
           "minPartySize": 1
         },
         {
@@ -40447,9 +40447,9 @@
       "timeOfDay": "",
       "capacity": null,
       "enrichmentSource": "",
-      "status": "active",
-      "statusReason": null,
-      "statusFirstSeen": null,
+      "status": "inactive",
+      "statusReason": "fareharbor-item-archived",
+      "statusFirstSeen": "2026-12-04",
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.307704",
       "priceEnrichmentSource": "extract-prices-v7-api",
@@ -59954,9 +59954,9 @@
       "timeOfDay": "",
       "capacity": null,
       "enrichmentSource": "",
-      "status": "active",
-      "statusReason": null,
-      "statusFirstSeen": null,
+      "status": "inactive",
+      "statusReason": "fareharbor-item-archived",
+      "statusFirstSeen": "2026-12-04",
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.311632",
       "priceEnrichmentSource": "extract-prices-v7-api",
@@ -60012,7 +60012,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 539,
+      "price": 585,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 80,
@@ -60048,8 +60048,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.311644",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:54.082Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -60057,8 +60057,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "16 years and older",
-          "priceCents": 53900,
-          "price": 539,
+          "priceCents": 58500,
+          "price": 585,
           "minPartySize": 1
         },
         {
@@ -60066,8 +60066,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "3 - 15 years old",
-          "priceCents": 44200,
-          "price": 442,
+          "priceCents": 46800,
+          "price": 468,
           "minPartySize": 1
         },
         {
@@ -60075,8 +60075,8 @@
           "singular": "Infant (11kg+)",
           "plural": "Infants (11kg+)",
           "note": "",
-          "priceCents": 44200,
-          "price": 442,
+          "priceCents": 46800,
+          "price": 468,
           "minPartySize": 1
         },
         {
@@ -66376,7 +66376,7 @@
       "category": "",
       "location": "New Zealand/Southland/Oban",
       "island": "oban",
-      "price": 145,
+      "price": 179,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 85,
@@ -66410,8 +66410,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.313344",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:54.082Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -66419,8 +66419,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 14500,
-          "price": 145,
+          "priceCents": 17900,
+          "price": 179,
           "minPartySize": 1
         },
         {
@@ -66428,8 +66428,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 7500,
-          "price": 75,
+          "priceCents": 8900,
+          "price": 89,
           "minPartySize": 1
         },
         {
@@ -73712,7 +73712,7 @@
       "category": "",
       "location": "New Zealand/Southland/Milford Sound",
       "island": "milford-sound",
-      "price": 669,
+      "price": 799,
       "priceLabel": "Adult - Double Cabin",
       "priceConfidence": "high",
       "qualityScore": 92,
@@ -73749,8 +73749,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.315676",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:05:54.082Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -73758,8 +73758,8 @@
           "singular": "Adult - Double Cabin",
           "plural": "Adults - Double Cabin",
           "note": "Double Bed in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 66900,
-          "price": 669,
+          "priceCents": 79900,
+          "price": 799,
           "minPartySize": 1
         },
         {
@@ -73767,26 +73767,35 @@
           "singular": "Adult - Twin-Share Cabin",
           "plural": "Adults - Twin-Share Cabin",
           "note": "Two single beds in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 66900,
-          "price": 669,
+          "priceCents": 79900,
+          "price": 799,
           "minPartySize": 1
         },
         {
           "id": 479677,
           "singular": "Single Occupancy",
           "plural": "Single Occupancy",
-          "note": "Private cabin with ensuite for one adult. Fare is per guest.",
-          "priceCents": 128800,
-          "price": 1288,
+          "note": "Private cabin with ensuite for 1 adult. Fare is per guest. For bookings for 1 adult and 1 infant, please contact us directly.",
+          "priceCents": 154900,
+          "price": 1549,
           "minPartySize": 1
         },
         {
-          "id": 840011,
-          "singular": "Adult - Quad Share Cabin",
-          "plural": "Adult - Quad Share Cabin",
-          "note": "Four bunk shared dorm. Fare is per guest.",
-          "priceCents": 49900,
-          "price": 499,
+          "id": 479678,
+          "singular": "Adult - Family-Share Cabin",
+          "plural": "Adults - Family-Share Cabin",
+          "note": "3 guests required per cabin, fare is per guest.",
+          "priceCents": 64900,
+          "price": 649,
+          "minPartySize": 1
+        },
+        {
+          "id": 1296368,
+          "singular": "Child - Double Cabin",
+          "plural": "Child - Double Cabin",
+          "note": "Ages 3-15",
+          "priceCents": 55900,
+          "price": 559,
           "minPartySize": 1
         },
         {
@@ -73794,17 +73803,17 @@
           "singular": "Child - Twin-Share Cabin",
           "plural": "Children - Twin-Share Cabin",
           "note": "Ages 2-15. Children are required to share a room with an adult. Adult twin-share fare must be added per child.",
-          "priceCents": 39900,
-          "price": 399,
+          "priceCents": 55900,
+          "price": 559,
           "minPartySize": 1
         },
         {
-          "id": 840012,
-          "singular": "Child - Quad Share Cabin",
-          "plural": "Child - Quad Share Cabin",
-          "note": "Four bunk shared dorm. Fare is per guest.",
-          "priceCents": 29900,
-          "price": 299,
+          "id": 479679,
+          "singular": "Child - Family-Share Cabin",
+          "plural": "Children - Family-Share Cabin",
+          "note": "3 guests required per cabin, fare is per guest.",
+          "priceCents": 38900,
+          "price": 389,
           "minPartySize": 1
         },
         {
@@ -74884,7 +74893,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 69,
+      "price": 79,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 92,
@@ -74922,8 +74931,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.315798",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:03.912Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -74931,8 +74940,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 6900,
-          "price": 69,
+          "priceCents": 7900,
+          "price": 79,
           "minPartySize": 1
         },
         {
@@ -74940,8 +74949,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
-          "priceCents": 3500,
-          "price": 35,
+          "priceCents": 3900,
+          "price": 39,
           "minPartySize": 1
         },
         {
@@ -106915,7 +106924,7 @@
       "category": "",
       "location": "New Zealand/Southland/Manapouri",
       "island": "manapouri",
-      "price": 749,
+      "price": 999,
       "priceLabel": "Adult - Double Cabin",
       "priceConfidence": "high",
       "qualityScore": 93,
@@ -106952,8 +106961,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.322055",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:03.912Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -106961,8 +106970,8 @@
           "singular": "Adult - Double Cabin",
           "plural": "Adults - Double Cabin",
           "note": "Double Bed in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 74900,
-          "price": 749,
+          "priceCents": 99900,
+          "price": 999,
           "minPartySize": 1
         },
         {
@@ -106970,17 +106979,26 @@
           "singular": "Adult - Twin-Share Cabin",
           "plural": "Adults - Twin-Share Cabin",
           "note": "Two single beds in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 74900,
-          "price": 749,
+          "priceCents": 99900,
+          "price": 999,
           "minPartySize": 1
         },
         {
           "id": 479677,
           "singular": "Single Occupancy",
           "plural": "Single Occupancy",
-          "note": "Private cabin with ensuite for one adult. Fare is per guest.",
-          "priceCents": 144800,
-          "price": 1448,
+          "note": "Private cabin with ensuite for 1 adult. Fare is per guest. For bookings for 1 adult and 1 infant, please contact us directly.",
+          "priceCents": 194900,
+          "price": 1949,
+          "minPartySize": 1
+        },
+        {
+          "id": 1296368,
+          "singular": "Child - Double Cabin",
+          "plural": "Child - Double Cabin",
+          "note": "Ages 2-15. Children are required to share a room with an adult. Adult twin-share fare must be added per child.",
+          "priceCents": 69900,
+          "price": 699,
           "minPartySize": 1
         },
         {
@@ -106988,8 +107006,8 @@
           "singular": "Child - Twin-Share Cabin",
           "plural": "Children - Twin-Share Cabin",
           "note": "Ages 2-15. Children are required to share a room with an adult. Adult twin-share fare must be added per child.",
-          "priceCents": 44900,
-          "price": 449,
+          "priceCents": 69900,
+          "price": 699,
           "minPartySize": 1
         },
         {
@@ -107014,7 +107032,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 919,
+      "price": 1119,
       "priceLabel": "Adult - Double Cabin",
       "priceConfidence": "high",
       "qualityScore": 92,
@@ -107052,8 +107070,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.322068",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:11.436Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -107061,8 +107079,8 @@
           "singular": "Adult - Double Cabin",
           "plural": "Adults - Double Cabin",
           "note": "Ages 16+. Double Bed in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 91900,
-          "price": 919,
+          "priceCents": 111900,
+          "price": 1119,
           "minPartySize": 1
         },
         {
@@ -107070,17 +107088,17 @@
           "singular": "Adult - Twin-Share Cabin",
           "plural": "Adults - Twin-Share Cabin",
           "note": "Ages 16+. Two single beds in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 91900,
-          "price": 919,
+          "priceCents": 111900,
+          "price": 1119,
           "minPartySize": 1
         },
         {
           "id": 479677,
           "singular": "Single Occupancy",
           "plural": "Single Occupancy",
-          "note": "Ages 16+. Private cabin with ensuite for one adult. Fare is per guest.",
-          "priceCents": 166900,
-          "price": 1669,
+          "note": "Private cabin with ensuite for 1 adult. Fare is per guest. For bookings for 1 adult and 1 infant, please contact us directly.",
+          "priceCents": 206900,
+          "price": 2069,
           "minPartySize": 1
         },
         {
@@ -107088,8 +107106,8 @@
           "singular": "Child - Double Cabin",
           "plural": "Child - Double Cabin",
           "note": "Ages 3-15",
-          "priceCents": 55900,
-          "price": 559,
+          "priceCents": 81900,
+          "price": 819,
           "minPartySize": 1
         },
         {
@@ -107097,8 +107115,8 @@
           "singular": "Child - Twin-Share Cabin",
           "plural": "Children - Twin-Share Cabin",
           "note": "Ages 2-15. Children are required to share a room with an adult. Adult twin-share fare must be added per child.",
-          "priceCents": 67900,
-          "price": 679,
+          "priceCents": 81900,
+          "price": 819,
           "minPartySize": 1
         },
         {
@@ -107123,7 +107141,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 839,
+      "price": 939,
       "priceLabel": "Adult - Double Cabin",
       "priceConfidence": "high",
       "qualityScore": 88,
@@ -107161,8 +107179,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.322078",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:11.436Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -107170,8 +107188,8 @@
           "singular": "Adult - Double Cabin",
           "plural": "Adults - Double Cabin",
           "note": "Double Bed in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 83900,
-          "price": 839,
+          "priceCents": 93900,
+          "price": 939,
           "minPartySize": 1
         },
         {
@@ -107179,17 +107197,17 @@
           "singular": "Adult - Twin-Share Cabin",
           "plural": "Adults - Twin-Share Cabin",
           "note": "Two single beds in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 83900,
-          "price": 839,
+          "priceCents": 93900,
+          "price": 939,
           "minPartySize": 1
         },
         {
           "id": 479677,
           "singular": "Single Occupancy",
           "plural": "Single Occupancy",
-          "note": "Private cabin with ensuite for one adult. Fare is per guest.",
-          "priceCents": 148900,
-          "price": 1489,
+          "note": "Private cabin with ensuite for 1 adult. Fare is per guest. For bookings for 1 adult and 1 infant, please contact us directly.",
+          "priceCents": 168900,
+          "price": 1689,
           "minPartySize": 1
         },
         {
@@ -107197,8 +107215,8 @@
           "singular": "Adult - Family-Share Cabin",
           "plural": "Adults - Family-Share Cabin",
           "note": "3 guests required per cabin, fare is per guest.",
-          "priceCents": 70900,
-          "price": 709,
+          "priceCents": 78900,
+          "price": 789,
           "minPartySize": 1
         },
         {
@@ -107206,8 +107224,8 @@
           "singular": "Child - Double Cabin",
           "plural": "Child - Double Cabin",
           "note": "Ages 3-15",
-          "priceCents": 62900,
-          "price": 629,
+          "priceCents": 69900,
+          "price": 699,
           "minPartySize": 1
         },
         {
@@ -107215,8 +107233,8 @@
           "singular": "Child - Twin-Share Cabin",
           "plural": "Children - Twin-Share Cabin",
           "note": "Ages 2-15. Children are required to share a room with an adult. Adult twin-share fare must be added per child.",
-          "priceCents": 62900,
-          "price": 629,
+          "priceCents": 69900,
+          "price": 699,
           "minPartySize": 1
         },
         {
@@ -107224,8 +107242,8 @@
           "singular": "Child - Family-Share Cabin",
           "plural": "Children - Family-Share Cabin",
           "note": "3 guests required per cabin, fare is per guest.",
-          "priceCents": 48000,
-          "price": 480,
+          "priceCents": 52900,
+          "price": 529,
           "minPartySize": 1
         },
         {
@@ -107250,7 +107268,7 @@
       "category": "",
       "location": "New Zealand/Southland/Te Anau",
       "island": "te-anau",
-      "price": 823,
+      "price": 1023,
       "priceLabel": "Adult - Double Cabin",
       "priceConfidence": "high",
       "qualityScore": 93,
@@ -107288,8 +107306,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.322089",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:11.436Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -107297,8 +107315,8 @@
           "singular": "Adult - Double Cabin",
           "plural": "Adults - Double Cabin",
           "note": "Ages 16+. Double Bed in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 82300,
-          "price": 823,
+          "priceCents": 102300,
+          "price": 1023,
           "minPartySize": 1
         },
         {
@@ -107306,17 +107324,17 @@
           "singular": "Adult - Twin-Share Cabin",
           "plural": "Adults - Twin-Share Cabin",
           "note": "Ages 16+. Two single beds in private ensuite room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 82300,
-          "price": 823,
+          "priceCents": 102300,
+          "price": 1023,
           "minPartySize": 1
         },
         {
           "id": 479677,
           "singular": "Single Occupancy",
           "plural": "Single Occupancy",
-          "note": "Ages 16+. Private cabin with ensuite for one adult. Fare is per guest.",
-          "priceCents": 157300,
-          "price": 1573,
+          "note": "Private cabin with ensuite for 1 adult. Fare is per guest. For bookings for 1 adult and 1 infant, please contact us directly.",
+          "priceCents": 197300,
+          "price": 1973,
           "minPartySize": 1
         },
         {
@@ -107324,8 +107342,8 @@
           "singular": "Child - Double Cabin",
           "plural": "Child - Double Cabin",
           "note": "Ages 3-15",
-          "priceCents": 55900,
-          "price": 559,
+          "priceCents": 72300,
+          "price": 723,
           "minPartySize": 1
         },
         {
@@ -107333,8 +107351,8 @@
           "singular": "Child - Twin-Share Cabin",
           "plural": "Children - Twin-Share Cabin",
           "note": "Ages 2-15. Children are required to share a room with an adult. Adult twin-share fare must be added per child.",
-          "priceCents": 58300,
-          "price": 583,
+          "priceCents": 72300,
+          "price": 723,
           "minPartySize": 1
         },
         {
@@ -107359,7 +107377,7 @@
       "category": "",
       "location": "New Zealand/Southland/Te Anau",
       "island": "te-anau",
-      "price": 789,
+      "price": 889,
       "priceLabel": "Adult - Double Cabin",
       "priceConfidence": "high",
       "qualityScore": 88,
@@ -107397,8 +107415,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.322099",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:11.436Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -107406,8 +107424,8 @@
           "singular": "Adult - Double Cabin",
           "plural": "Adults - Double Cabin",
           "note": "Double bed with ensuite for 2 adults. Fare is per guest.",
-          "priceCents": 78900,
-          "price": 789,
+          "priceCents": 88900,
+          "price": 889,
           "minPartySize": 1
         },
         {
@@ -107415,17 +107433,17 @@
           "singular": "Adult - Twin-Share Cabin",
           "plural": "Adults - Twin-Share Cabin",
           "note": "Two single beds with ensuite for two guests. Fare is per guest.",
-          "priceCents": 78900,
-          "price": 789,
+          "priceCents": 88900,
+          "price": 889,
           "minPartySize": 1
         },
         {
           "id": 479677,
           "singular": "Single Occupancy",
           "plural": "Single Occupancy",
-          "note": "Private cabin with ensuite for one adult. Fare is per guest.",
-          "priceCents": 143900,
-          "price": 1439,
+          "note": "Private cabin with ensuite for 1 adult. Fare is per guest. For bookings for 1 adult and 1 infant, please contact us directly.",
+          "priceCents": 163900,
+          "price": 1639,
           "minPartySize": 1
         },
         {
@@ -107433,8 +107451,8 @@
           "singular": "Adult - Family-Share Cabin",
           "plural": "Adults - Family-Share Cabin",
           "note": "3 guests required per cabin, fare is per guest.",
-          "priceCents": 65900,
-          "price": 659,
+          "priceCents": 73900,
+          "price": 739,
           "minPartySize": 1
         },
         {
@@ -107442,8 +107460,8 @@
           "singular": "Child - Double Cabin",
           "plural": "Child - Double Cabin",
           "note": "Ages 3-15",
-          "priceCents": 57900,
-          "price": 579,
+          "priceCents": 64900,
+          "price": 649,
           "minPartySize": 1
         },
         {
@@ -107451,8 +107469,8 @@
           "singular": "Child - Twin-Share Cabin",
           "plural": "Children - Twin-Share Cabin",
           "note": "Ages 2-15 • An adult must be booked per child",
-          "priceCents": 57900,
-          "price": 579,
+          "priceCents": 64900,
+          "price": 649,
           "minPartySize": 1
         },
         {
@@ -107460,8 +107478,8 @@
           "singular": "Child - Family-Share Cabin",
           "plural": "Children - Family-Share Cabin",
           "note": "3 guests required per cabin, fare is per guest.",
-          "priceCents": 43000,
-          "price": 430,
+          "priceCents": 47900,
+          "price": 479,
           "minPartySize": 1
         },
         {
@@ -107711,7 +107729,7 @@
       "category": "",
       "location": "New Zealand/Southland/Manapouri",
       "island": "manapouri",
-      "price": 749,
+      "price": 799,
       "priceLabel": "Adult - Twin-Share Cabin",
       "priceConfidence": "high",
       "qualityScore": 83,
@@ -107748,8 +107766,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.322206",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:21.866Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -107757,17 +107775,17 @@
           "singular": "Adult - Twin-Share Cabin",
           "plural": "Adults - Twin-Share Cabin",
           "note": "Two single beds in private room. 2 guests required per cabin, fare is per guest.",
-          "priceCents": 74900,
-          "price": 749,
+          "priceCents": 79900,
+          "price": 799,
           "minPartySize": 1
         },
         {
           "id": 479677,
           "singular": "Single Occupancy",
           "plural": "Single Occupancy",
-          "note": "Ages 16+",
-          "priceCents": 136500,
-          "price": 1365,
+          "note": "Private cabin with ensuite for 1 adult. Fare is per guest. For bookings for 1 adult and 1 infant, please contact us directly.",
+          "priceCents": 154900,
+          "price": 1549,
           "minPartySize": 1
         },
         {
@@ -107775,8 +107793,8 @@
           "singular": "Adult - Family-Share Cabin",
           "plural": "Adults - Family-Share Cabin",
           "note": "Ages 16+",
-          "priceCents": 59900,
-          "price": 599,
+          "priceCents": 62900,
+          "price": 629,
           "minPartySize": 1
         },
         {
@@ -107784,8 +107802,8 @@
           "singular": "Child - Twin-Share Cabin",
           "plural": "Children - Twin-Share Cabin",
           "note": "Ages 2-15. Children are required to share a room with an adult. Adult twin-share fare must be added per child.",
-          "priceCents": 44900,
-          "price": 449,
+          "priceCents": 55900,
+          "price": 559,
           "minPartySize": 1
         },
         {
@@ -107793,8 +107811,8 @@
           "singular": "Child - Family-Share Cabin",
           "plural": "Children - Family-Share Cabin",
           "note": "Ages 3-15",
-          "priceCents": 29900,
-          "price": 299,
+          "priceCents": 31400,
+          "price": 314,
           "minPartySize": 1
         }
       ],
@@ -161857,7 +161875,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 1249,
+      "price": 1284,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 83,
@@ -161896,8 +161914,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.342347",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:45.398Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -161905,9 +161923,9 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 124900,
-          "price": 1249,
-          "minPartySize": 2
+          "priceCents": 128400,
+          "price": 1284,
+          "minPartySize": 1
         },
         {
           "id": 447682,
@@ -161916,7 +161934,7 @@
           "note": "Ages 5-15 | Must be booked with at least 1 adult",
           "priceCents": 84900,
           "price": 849,
-          "minPartySize": 2
+          "minPartySize": 1
         }
       ],
       "priceIncludesBookingFees": true,
@@ -162790,7 +162808,7 @@
       "category": "",
       "location": "New Zealand/Otago/Queenstown",
       "island": "queenstown",
-      "price": 339,
+      "price": 359,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 78,
@@ -162827,8 +162845,8 @@
       "statusFirstSeen": null,
       "statusConsecutiveRuns": null,
       "lastUpdated": "2026-05-27T13:58:51.342885",
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-08-24T19:06:45.398Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high",
       "priceBreakdown": [
         {
@@ -162836,8 +162854,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 33900,
-          "price": 339,
+          "priceCents": 35900,
+          "price": 359,
           "minPartySize": 1
         },
         {
@@ -222573,7 +222591,7 @@
       "category": "",
       "location": "Queenstown, New Zealand",
       "island": "queenstown",
-      "price": 899,
+      "price": 944,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 8,
@@ -222613,8 +222631,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "16 years and older",
-          "priceCents": 89900,
-          "price": 899,
+          "priceCents": 94400,
+          "price": 944,
           "minPartySize": 1
         },
         {
@@ -222622,8 +222640,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Must be booked with at least 1 Adult",
-          "priceCents": 65200,
-          "price": 652,
+          "priceCents": 68700,
+          "price": 687,
           "minPartySize": 1
         },
         {
@@ -222631,8 +222649,8 @@
           "singular": "Infant (11kg+)",
           "plural": "Infants (11kg+)",
           "note": "3-4 yrs | Must be booked with at least 1 Adult",
-          "priceCents": 52700,
-          "price": 527,
+          "priceCents": 53300,
+          "price": 533,
           "minPartySize": 1
         },
         {
@@ -222640,15 +222658,15 @@
           "singular": "Infant",
           "plural": "Infants",
           "note": "Maximum 11kg | Must be booked with at least 1 Adult",
-          "priceCents": 5900,
-          "price": 59,
+          "priceCents": 6500,
+          "price": 65,
           "minPartySize": 1
         }
       ],
-      "priceIncludesBookingFees": false,
+      "priceIncludesBookingFees": true,
       "priceIncludesTaxes": true,
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-05-28T06:23:30.099Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high"
     },
     {
@@ -222660,7 +222678,7 @@
       "category": "",
       "location": "Queenstown, New Zealand",
       "island": "queenstown",
-      "price": 889,
+      "price": 904,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 8,
@@ -222700,8 +222718,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "16 years and older",
-          "priceCents": 88900,
-          "price": 889,
+          "priceCents": 90400,
+          "price": 904,
           "minPartySize": 1
         },
         {
@@ -222709,8 +222727,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "Must be booked with at least 1 Adult",
-          "priceCents": 64700,
-          "price": 647,
+          "priceCents": 65700,
+          "price": 657,
           "minPartySize": 1
         },
         {
@@ -222718,8 +222736,8 @@
           "singular": "Infant (11kg+)",
           "plural": "Infants (11kg+)",
           "note": "3-4 yrs | Must be booked with at least 1 Adult",
-          "priceCents": 52700,
-          "price": 527,
+          "priceCents": 53300,
+          "price": 533,
           "minPartySize": 1
         },
         {
@@ -222727,15 +222745,15 @@
           "singular": "Infant",
           "plural": "Infants",
           "note": "Maximum 11kg | Must be booked with at least 1 Adult",
-          "priceCents": 5900,
-          "price": 59,
+          "priceCents": 6500,
+          "price": 65,
           "minPartySize": 1
         }
       ],
-      "priceIncludesBookingFees": false,
+      "priceIncludesBookingFees": true,
       "priceIncludesTaxes": true,
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-05-28T06:23:30.099Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high"
     },
     {
@@ -222747,7 +222765,7 @@
       "category": "",
       "location": "Queenstown, New Zealand",
       "island": "queenstown",
-      "price": 744,
+      "price": 839,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 7,
@@ -222787,8 +222805,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 74400,
-          "price": 744,
+          "priceCents": 83900,
+          "price": 839,
           "minPartySize": 1
         },
         {
@@ -222796,8 +222814,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "6 - 15 years old",
-          "priceCents": 52200,
-          "price": 522,
+          "priceCents": 64500,
+          "price": 645,
           "minPartySize": 1
         },
         {
@@ -222819,10 +222837,10 @@
           "minPartySize": 1
         }
       ],
-      "priceIncludesBookingFees": false,
+      "priceIncludesBookingFees": true,
       "priceIncludesTaxes": true,
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-05-28T06:23:34.239Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high"
     },
     {
@@ -222834,7 +222852,7 @@
       "category": "",
       "location": "Queenstown, New Zealand",
       "island": "queenstown",
-      "price": 759,
+      "price": 849,
       "priceLabel": "Adult",
       "priceConfidence": "high",
       "qualityScore": 7,
@@ -222874,8 +222892,8 @@
           "singular": "Adult",
           "plural": "Adults",
           "note": "Ages 16+",
-          "priceCents": 75900,
-          "price": 759,
+          "priceCents": 84900,
+          "price": 849,
           "minPartySize": 1
         },
         {
@@ -222883,8 +222901,8 @@
           "singular": "Child",
           "plural": "Children",
           "note": "6 - 15 years old",
-          "priceCents": 51700,
-          "price": 517,
+          "priceCents": 61500,
+          "price": 615,
           "minPartySize": 1
         },
         {
@@ -222906,10 +222924,10 @@
           "minPartySize": 1
         }
       ],
-      "priceIncludesBookingFees": false,
+      "priceIncludesBookingFees": true,
       "priceIncludesTaxes": true,
-      "priceEnrichmentSource": "extract-prices-v7-api",
-      "priceEnrichmentAt": "2026-05-28T06:23:34.239Z",
+      "priceEnrichmentSource": "s74-price-preview-4date",
+      "priceEnrichmentAt": "2026-12-04T16:45:00Z",
       "priceEnrichmentStatus": "high"
     },
     {
@@ -223648,9 +223666,9 @@
       "timeOfDay": [],
       "capacity": null,
       "enrichmentSource": "hermes-fh-api",
-      "status": "active",
-      "statusReason": null,
-      "statusFirstSeen": null,
+      "status": "inactive",
+      "statusReason": "fareharbor-item-archived",
+      "statusFirstSeen": "2026-12-04",
       "statusConsecutiveRuns": 0,
       "lastUpdated": "2026-05-27T13:58:51.381970",
       "needsEnrichment": true,
@@ -223846,9 +223864,9 @@
       "timeOfDay": [],
       "capacity": null,
       "enrichmentSource": "hermes-fh-api",
-      "status": "active",
-      "statusReason": null,
-      "statusFirstSeen": null,
+      "status": "inactive",
+      "statusReason": "fareharbor-item-archived",
+      "statusFirstSeen": "2026-12-04",
       "statusConsecutiveRuns": 0,
       "lastUpdated": "2026-05-27T13:58:51.382087",
       "needsEnrichment": true,
@@ -223955,9 +223973,9 @@
       "timeOfDay": [],
       "capacity": null,
       "enrichmentSource": "hermes-fh-api",
-      "status": "active",
-      "statusReason": null,
-      "statusFirstSeen": null,
+      "status": "inactive",
+      "statusReason": "fareharbor-item-archived",
+      "statusFirstSeen": "2026-12-04",
       "statusConsecutiveRuns": 0,
       "lastUpdated": "2026-05-27T13:58:51.382169",
       "needsEnrichment": true,
@@ -224059,9 +224077,9 @@
       "timeOfDay": [],
       "capacity": null,
       "enrichmentSource": "hermes-fh-api",
-      "status": "active",
-      "statusReason": null,
-      "statusFirstSeen": null,
+      "status": "inactive",
+      "statusReason": "fareharbor-item-archived",
+      "statusFirstSeen": "2026-12-04",
       "statusConsecutiveRuns": 0,
       "lastUpdated": "2026-05-27T13:58:51.382255",
       "needsEnrichment": true,
