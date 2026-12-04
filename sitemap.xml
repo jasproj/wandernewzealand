@@ -472,6 +472,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://wandernewzealand.com/stewart-island.html</loc>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://wandernewzealand.com/fiordland-cruises.html</loc>
         <lastmod>2026-12-04</lastmod>
         <changefreq>weekly</changefreq>
