@@ -290,6 +290,16 @@ ul, ol { list-style: none; }
     overflow-x: hidden;
 }
 
+/* Desktop: hub pages without the homepage slideshow size the hero to its
+   content instead of a full 100vh, so the first tours show above the fold. */
+@media (min-width: 769px) {
+    .hero:not(:has(.hero-bg)) {
+        min-height: auto;
+        padding-top: 64px;
+        padding-bottom: 56px;
+    }
+}
+
 /* Mobile: compact hero so tours visible in 1 scroll */
 @media (max-width: 768px) {
     .hero {
